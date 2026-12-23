@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="./midnight.png" width="100%" alt="Gunn Seth — a pixel cat watching the city under a crescent moon" />
+  <img src="./midnight1.png" width="100%" alt="Gunn Seth — a pixel cat watching the city under a crescent moon" />
 </p>
 
 <p align="center">
   I build web apps and experiment with machine learning.<br />
-  I’ve also written a <a href="https://github.com/gunnseth55/Gunn_Compiler">small compiler in C++</a>.
 </p>
 
 <p align="center">
